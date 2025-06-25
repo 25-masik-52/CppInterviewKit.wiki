@@ -4,8 +4,8 @@
 <img src="https://github.com/25-masik-52/CppInterviewKit/blob/master/assets/png/setup_2_1.png" width="45%" alt="Oh no! Read text instructions)">
 
 #### 2.2. Select "Community plugins" then click "turn on" button and go to search page by clicking the corresponding button.
-<img src="https://github.com/25-masik-52/CppInterviewKit/blob/master/assets/png/setup_2_2.png" width="45%" alt="Oh no! Read text instructions)" style="display: inline-block;">
-<img src="https://github.com/25-masik-52/CppInterviewKit/blob/master/assets/png/setup_2_3.png" width="45%" alt="Oh no! Read text instructions)" style="display: inline-block;">
+<img src="https://github.com/25-masik-52/CppInterviewKit/blob/master/assets/png/setup_2_2.png" width="45%" alt="Oh no! Read text instructions)">
+<img src="https://github.com/25-masik-52/CppInterviewKit/blob/master/assets/png/setup_2_3.png" width="45%" alt="Oh no! Read text instructions)">
 
 #### 2.3. In the search bar type "Admonition" and click on it.
 <img src="https://github.com/25-masik-52/CppInterviewKit/blob/master/assets/png/setup_2_4.png" width="45%" alt="Oh no! Read text instructions)">
