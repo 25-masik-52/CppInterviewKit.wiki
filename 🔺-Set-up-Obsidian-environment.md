@@ -1,6 +1,4 @@
-# Let`s start!
-
-### 1. 🔺 Store Management
+### 1. Store Management
 
 #### 1.1. Click on "Obsidian Vault" combo-box in left bottom corner.
 <img src="https://github.com/25-masik-52/CppInterviewKit/blob/master/assets/png/setup_1_1.png" width="50%" alt="Oh no! Read text instructions)">
