@@ -1,11 +1,5 @@
 # Let`s start!
 
-### 0. Preparation
-
-#### 0.1. Open Obsidian.
-
-> Note: Symbol "🔺" means a mandatory step to set up the environment.
-
 ### 1. 🔺 Store Management
 
 #### 1.1. Click on "Obsidian Vault" combo-box in left bottom corner.
