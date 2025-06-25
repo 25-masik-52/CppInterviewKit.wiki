@@ -17,6 +17,6 @@
 #### 2.5. Close the "Community plugins" window by clicking on cross-button in the right-top button.
 <img src="https://github.com/25-masik-52/CppInterviewKit/blob/master/assets/png/setup_2_7.png" width="45%" alt="Oh no! Read text instructions)">
 
-#### 2.6. Go to settings, under the "Community plugins" tab select "Admonition". In front of "Import Admonition(s)" label click "Choose files" and select [admonitions.json](https://github.com/25-masik-52/CppInterviewKit/blob/master/config/admonitions.json). Under this setting, you should see multi-colored templates. After setting up, close the settings window.
+#### 2.6. Go to settings, under the "Community plugins" tab select "Admonition". In front of "Import Admonition(s)" label click "Choose files" and select [admonitions.json](config/admonitions.json). Under this setting, you should see multi-colored templates. After setting up, close the settings window.
 <img src="https://github.com/25-masik-52/CppInterviewKit/blob/master/assets/png/setup_2_8.png" width="45%" alt="Oh no! Read text instructions)">
 <img src="https://github.com/25-masik-52/CppInterviewKit/blob/master/assets/png/setup_2_9.png" width="45%" alt="Oh no! Read text instructions)">
